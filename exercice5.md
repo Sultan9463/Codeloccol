@@ -5,8 +5,8 @@
 
 ## 2. Reponses
 
-- mkdir -projet_scolaire/maths projet_scolaire/sciences : pour créer un arborescence en une seule commande<br>
-- cd rojet_scolaire/maths : pour entrer dans le dossier maths<br>
+- mkdir -p projet_scolaire/maths projet_scolaire/sciences : pour créer un arborescence en une seule commande<br>
+- cd projet_scolaire/maths : pour entrer dans le dossier maths<br>
 - touch equations.txt : pour créer un fichier text <br>
 - echo "x^2 + y^2 = z^2" > equations.tx : pour mettre le contenu dans le fichier <br>
 - cd .. pour revenir au dossier projet_scolaire <br> 
@@ -16,7 +16,7 @@
 - cd .. : pour remonter de deux pas c'est a dire retourner dans le dossier parent qui est projet_scolaire <br>
 - en suite j'ai fait cd maths pour entrer dans le dossier maths<br>
 - mv equations.txt geometrie.txt. : pour renommer le fichien en geometrie.txt <br>
-- cd.. : remonter en arriere <br>
+- cd .. : remonter en arriere <br>
 - cd sciences : entrer dans le dossier <br>
 - mv experiences.txt ../maths : pour déplacer le fichier experiences.txt dans le dossier maths<br>
 - rmdir sciences pour supprimer le dossier sciences
