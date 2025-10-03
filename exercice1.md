@@ -1,4 +1,4 @@
-# Correction_de l'exercice2.md
+# Correction_de l'exercice1.md
 
 ### Dans le prémier exercice nous avons eu à utilisé un certains nombres des commandes qui nous a servir de comprendre les fonctionsnement des certaines ligne de commande.
 
